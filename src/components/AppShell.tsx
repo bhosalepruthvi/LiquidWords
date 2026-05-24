@@ -7,7 +7,7 @@ type AppShellProps = {
 
 export function AppShell({ children, className }: AppShellProps) {
   return (
-    <div className={cn("min-h-screen bg-zinc-50 text-zinc-900", className)}>
+    <div className={cn("min-h-screen bg-lw-canvas text-lw-main", className)}>
       {children}
     </div>
   );

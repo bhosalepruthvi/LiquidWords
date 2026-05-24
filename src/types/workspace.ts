@@ -1,0 +1,11 @@
+export type WorkspaceRole = "owner" | "editor" | "viewer";
+
+export type Workspace = {
+  id: string;
+  name: string;
+  owner_id: string;
+  created_at: string;
+  updated_at: string;
+  document_count: number;
+  role: WorkspaceRole;
+};
